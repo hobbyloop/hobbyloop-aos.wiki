@@ -47,9 +47,19 @@ feat: hobbyloop 회원가입 기능 개발 #4
 <br>
 
 ### Branch 생성 네이밍 규칙
-> ``<Type>/#이슈번호-<화면>_<기능>(optional)``
+```bash
+<type>/#이슈번호-<화면>_<기능>(optional)
+```
 - feature은 축약된 형태로 ``feat``으로만 사용합니다. 
+
+
 - ``feat/#3-kakao_login``, ``feat/#4-splash``, ``feat/#8-home_appbar``
+
+```bash
+- feat/#3-kakao_login
+- feat/#4-splash
+- feat/#8-home_appbar
+```
 
 <br>
 
