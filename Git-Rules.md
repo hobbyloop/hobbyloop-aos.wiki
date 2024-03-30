@@ -10,16 +10,13 @@
 ### Commit Message
 - 커밋 메세지는 어떤 작업이 이뤄졌는지 명시적으로 작성합니다.
 ```bash
-type: 내용 #ISSUE_NUMBER
-예시)feat: 특정 컴포넌트 추가 #4
+type: Subject #ISSUE_NUMBER
+예시)
+feat: 특정 컴포넌트 추가 #4
 
-Body (optional)
-
-Footer (optional)
-```
 #### Type
 
-|Type|Description|
+|type|description|
 |:---|:---|
 |``feat``|새로운 기능 추가|
 |``fix``|버그 수정|
@@ -35,22 +32,11 @@ Footer (optional)
 #### Subject
 - 커밋의 작업 내용 간략히 설명
 
-#### Body
-- 커밋의 작업 내용을 길게 설명 필요 시 작성
-- Subject로 표현하기 모호할 때는 Body로 표현
-
-#### Footer
-- PR 요청 전 마지막 커밋일 경우에 이슈 번호 표기
 
 #### Examples
 ```bash
-[feat] : hobbyloop 회원가입 기능 개발
+feat: hobbyloop 회원가입 기능 개발 #4
 
-회원가입 기능 개발
-- 카카오 로그인 연동
-- 구글 로그인 연동
-
-Closes #125
 ```
 <br>
 
@@ -66,16 +52,16 @@ Closes #125
 
 # Branch
 ### Branch 종류
-1. master : 배포 가능한 상태만 관리하는 브랜치, Github Actions + Firebase App Distribution 자동화 예정
+1. main : 배포 가능한 상태만 관리하는 브랜치, Github Actions + Firebase App Distribution 자동화 예정
 2. develop : 다음 출시 버전을 개발하는 브랜치, 모든 feature 브랜치는 해당 develop에 병합
 3. feat(feature) : 기능 개발하는 브랜치, 팀원은 각자의 업무를 개발할 때 해당 브랜치 생성
 
 <br>
 
 ### Branch 생성 네이밍 규칙
-> ``<Type>/<화면>_<기능>(optional)``
+> ``<Type>/#이슈번호-<화면>_<기능>(optional)``
 - feature은 축약된 형태로 ``feat``으로만 사용합니다. 
-- ``feat/kakao_login``, ``feat/splash``, ``feat/home_appbar``
+- ``feat/#3-kakao_login``, ``feat/#4-splash``, ``feat/#8-home_appbar``
 
 <br>
 
