@@ -10,9 +10,8 @@
 ### Commit Message
 - 커밋 메세지는 어떤 작업이 이뤄졌는지 명시적으로 작성합니다.
 ```bash
-type: 내용 ISSUE_NUMBER
-ex)
-feat: 특정 컴포넌트 추가 #4
+type: 내용 #ISSUE_NUMBER
+예시)feat: 특정 컴포넌트 추가 #4
 
 Body (optional)
 
