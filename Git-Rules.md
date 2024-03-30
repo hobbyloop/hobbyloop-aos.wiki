@@ -13,7 +13,7 @@
 type: Subject #ISSUE_NUMBER
 ```
 
-#### Examples
+#### Commit Message Example
 ```bash
 feat: hobbyloop 회원가입 기능 개발 #4
 
@@ -52,9 +52,7 @@ feat: hobbyloop 회원가입 기능 개발 #4
 ```
 - feature은 축약된 형태로 ``feat``으로만 사용합니다. 
 
-
-- ``feat/#3-kakao_login``, ``feat/#4-splash``, ``feat/#8-home_appbar``
-
+### Branch Example
 ```bash
 - feat/#3-kakao_login
 - feat/#4-splash
