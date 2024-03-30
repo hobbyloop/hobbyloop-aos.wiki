@@ -1,4 +1,5 @@
-HobbyLoop는 첫 출시 전까지는 [Github flow를 따르고 이후부터는 Git flow 또는 Gitlab flow](https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/)로 변경할 예정입니다.
+# 전략
+- git flow
 
 # Commit 규칙
 - 하나의 커밋에는 한 단위의 작업
@@ -9,7 +10,9 @@ HobbyLoop는 첫 출시 전까지는 [Github flow를 따르고 이후부터는 G
 ### Commit Message
 - 커밋 메세지는 어떤 작업이 이뤄졌는지 명시적으로 작성합니다.
 ```bash
-[Type] [ISSUE_NUMBER] : Subject
+type: 내용 ISSUE_NUMBER
+ex)
+feat: 특정 컴포넌트 추가 #4
 
 Body (optional)
 
