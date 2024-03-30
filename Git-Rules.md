@@ -36,17 +36,6 @@ type: Subject #ISSUE_NUMBER
 feat: hobbyloop 회원가입 기능 개발 #4
 
 ```
-<br>
-
-### Commit 취소
-- reset : 원하시는 시점으로 돌아간 뒤 이후 내역들을 지움. soft, mixed, hard에 따라 취소된 코드의 상태가 달라짐.
-- revert : 되돌리기 원하는 시점의 커밋을 거꾸로 실행, 거꾸로 실행한 이력도 커밋 내역으로 남음.
-
-![image](https://user-images.githubusercontent.com/34837583/225057768-56a47f84-88cc-47a2-a7d0-bad6ee533480.png)
-
-``Hobbyloop에서는 히스토리 관리를 위해 reset은 사용하지 않고 revert만 사용합니다.``
-
-<br><br>
 
 # Branch
 ### Branch 종류
@@ -91,7 +80,7 @@ close [ISSUE_NUMBER]
 ```
 
 ### Examples
-[Feat][2] 로그인 연동 기능
+[feat][2] 로그인 연동 기능
 ```bash 
 로그인 연동 기능
 
