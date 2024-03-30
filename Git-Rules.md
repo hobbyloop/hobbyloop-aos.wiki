@@ -99,6 +99,9 @@ close [ISSUE_NUMBER]
 - 화면이미지 링크
 
 - 이미지 첨부
+
+Close Issue
+Close #2
 ```
 
 <br>
