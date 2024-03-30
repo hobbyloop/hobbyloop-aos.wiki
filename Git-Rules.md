@@ -12,6 +12,13 @@
 ```bash
 type: Subject #ISSUE_NUMBER
 ```
+
+#### Examples
+```bash
+feat: hobbyloop 회원가입 기능 개발 #4
+
+```
+
 #### Type
 
 |type|description|
@@ -30,12 +37,6 @@ type: Subject #ISSUE_NUMBER
 #### Subject
 - 커밋의 작업 내용 간략히 설명
 
-
-#### Examples
-```bash
-feat: hobbyloop 회원가입 기능 개발 #4
-
-```
 
 # Branch
 ### Branch 종류
